@@ -1,8 +1,6 @@
 import { NextResponse } from "next/server";
 import { Ferramenta } from "@/classes/Ferramenta";
 import { buscarFerramentaPorId, editarFerramenta, deletarFerramenta } from "@/data/ferramentaData";
-import { exitCode } from "process";
-import next from "next";
 
 type Params = {
     params: Promise<{
@@ -102,7 +100,7 @@ export async function DELETE(request: Request, { params }: Params) {
     };
 
     return NextResponse.json(
-        { mensagem: "Ferramenta excluida com sucesso." },
+        { mensagem: "Ferramenta excluída com sucesso." },
         { status: 200 }
     );
 }
